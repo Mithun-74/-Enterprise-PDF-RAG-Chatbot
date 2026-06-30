@@ -18,9 +18,8 @@ A powerful Retrieval-Augmented Generation (RAG) chatbot that lets you upload PDF
 
 ## 🖼️ Screenshot
 
-![RAG PDF ChatBot screenshot](screenshots/chatbot_screenshot.png)
+![RAG PDF ChatBot screenshot][RAG CHATBOT](image.png)!
 
-> Add your screenshot file to `screenshots/chatbot_screenshot.png` and update the image path if needed.
 
 ---
 
@@ -106,7 +105,7 @@ export GROQ_API_KEY="your-api-key-here"
 python app.py
 ```
 
-The application will launch a local Gradio web interface (typically at `http://localhost:7860`)
+The application will launch a huggingface.co (typically at `https://huggingface.co/spaces/Mithun74/RAG_CHATBOT`)
 
 ### How to Use:
 
