@@ -1,0 +1,7 @@
+gradio
+groq
+sentence-transformers
+faiss-cpu
+PyMuPDF
+numpy
+torch
